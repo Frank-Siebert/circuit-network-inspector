@@ -27,7 +27,7 @@ data:extend({
   {
     type = "custom-input",
     name = "cni_next",
-    key_sequence = "CONTROL + CTRL + RIGHT",
+    key_sequence = "CONTROL + ALT + RIGHT",
     alternative_key_sequence = "mouse-button-5", -- Optional: matches mouse forward button
     consuming = "none",
     action = "lua"
