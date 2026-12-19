@@ -353,9 +353,9 @@ function Behavior_accesses(entity, behavior, network)
       if combinator_wires_selected(p.first_signal_networks , false, entity, network) or
          combinator_wires_selected(p.second_signal_networks, false, entity, network) then
         add_read(
-          (signal_to_rich_text(p.first_signal) or p.first_constant)
+          (signal_to_rich_text(p.first_signal) or p.first_constant or "N/A")
             .. p.operation
-            .. (signal_to_rich_text(p.second_signal) or p.second_constant),
+            .. (signal_to_rich_text(p.second_signal) or p.second_constant or "N/A"),
           Signal_access:new{
             description = "arithmetic operation",
             direct_access = {
