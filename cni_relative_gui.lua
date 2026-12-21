@@ -65,6 +65,7 @@ local entity_type_to_gui_type = {
     -- Flüssigkeiten & Rohre
     ["storage-tank"]             = defines.relative_gui_type.pipe_gui,
     ["pipe"]                     = defines.relative_gui_type.pipe_gui,
+    ["pipe-to-ground"]           = defines.relative_gui_type.pipe_gui,
     ["pump"]                     = defines.relative_gui_type.pump_gui,
 
     -- space
